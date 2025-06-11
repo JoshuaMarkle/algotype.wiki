@@ -2,9 +2,6 @@
 
 ## Keywords
 
-
-# Keywords
-
 Primary
 
 - typing test for programmers
