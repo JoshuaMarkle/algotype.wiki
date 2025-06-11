@@ -119,3 +119,7 @@ function removePassword(currentUser):
   removePasswordFromUser(currentUser)
   return success("Password removed")
 ```
+
+## Account Recovery
+
+In the case that the user forgets their password or needs to sign in with their account without a password, there will be the option for magic link login where the user is sent an email and then they receive a link to login.
