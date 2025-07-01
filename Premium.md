@@ -16,8 +16,9 @@
 - Support for more features
 
 ### Cost:
-- $9/month for premium (from $20/month)
-- $5/month for student premium (from $20/month)
+- $5/month for premium (from $10/month)
+- $3/month for student premium (coming soon)
+- Grandfather early users into better price (will go up to $20)
 
 ## Possible Features
 - Share feature (scores + PRs + progress + account)
@@ -48,3 +49,6 @@
 - Should algotype.net **not** be minimal?
   - Instead advertise that is is non-minimal and trys to have every feature you would want
   - Inherent flaw in wanting minimal software -> miss out of features
+- Get that "aha moment"
+  - Progress charts are free
+  - Practicing a single feature/symbol shows this instantly
